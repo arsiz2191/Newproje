@@ -1,0 +1,28 @@
+{
+  "level_id": 26,
+  "stage_type": "DogaMimar",
+  "biome": "KurakVadi",
+  "grid_size": [4, 3],
+  "initial_state": {
+    "co2_level": 30,
+    "budget_remaining": 0,
+    "moves_left": 20,
+    "factory_cells": []
+  },
+  "pipe_tiles": [
+    { "shape": "L", "rotation": 0, "position": [0, 1] },
+    { "shape": "I", "rotation": 90, "position": [1, 1] },
+    { "shape": "T", "rotation": 180, "position": [2, 1] },
+    { "shape": "L", "rotation": 270, "position": [3, 1] }
+  ],
+  "wind_turbines": 2,
+  "win_conditions": {
+    "target_co2": 0,
+    "required_cards_placed": 0,
+    "max_moves": 12
+  },
+  "visual_layers": {
+    "pollution_overlay_opacity": 0.6,
+    "success_transition_color_hex": "#A8E6CF"
+  }
+}

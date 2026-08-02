@@ -1,0 +1,26 @@
+{
+  "level_id": 1,
+  "stage_type": "MinikCevreci",
+  "biome": "KirliKumsal",
+  "grid_size": [1, 1],
+  "initial_state": {
+    "co2_level": 0,
+    "budget_remaining": 0,
+    "moves_left": 999,
+    "factory_cells": []
+  },
+  "trash_items": [
+    { "type": "plastic", "x": 0.25, "y": 0.4 },
+    { "type": "glass", "x": 0.55, "y": 0.35 },
+    { "type": "paper", "x": 0.75, "y": 0.55 }
+  ],
+  "win_conditions": {
+    "target_co2": 0,
+    "required_cards_placed": 0,
+    "max_moves": 0
+  },
+  "visual_layers": {
+    "pollution_overlay_opacity": 0.75,
+    "success_transition_color_hex": "#A8E6CF"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "level_id": 71,
+  "stage_type": "EkoStratejist",
+  "biome": "KarbonKiyisi",
+  "grid_size": [5, 5],
+  "initial_state": {
+    "co2_level": 80,
+    "budget_remaining": 150,
+    "moves_left": 12,
+    "factory_cells": [[0,2], [4,4]]
+  },
+  "placeable_cards": [
+    { "id": "solar", "cost": 30, "co2_reduction": 10, "grid_occupancy": [2, 2], "type": "solar" },
+    { "id": "wind", "cost": 40, "co2_reduction": 15, "grid_occupancy": [1, 3], "type": "wind" },
+    { "id": "filter", "cost": 50, "co2_reduction": 20, "grid_occupancy": [1, 2], "type": "filter" },
+    { "id": "forest", "cost": 20, "co2_reduction": 5, "grid_occupancy": [1, 1], "type": "forest" }
+  ],
+  "win_conditions": {
+    "target_co2": 0,
+    "required_cards_placed": 3,
+    "max_moves": 12
+  },
+  "visual_layers": {
+    "pollution_overlay_opacity": 0.7,
+    "success_transition_color_hex": "#A8E6CF"
+  }
+}
